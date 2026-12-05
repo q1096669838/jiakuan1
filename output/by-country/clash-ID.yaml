@@ -4,32 +4,32 @@ allow-lan: true
 mode: rule
 log-level: info
 proxies:
-- name: 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
-  server: 188.114.97.1
+- name: 🇮🇩 印尼 (Indonesia) 01 - xiaohe
+  server: 104.21.9.150
   port: 443
   udp: true
   type: vless
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  uuid: 3b01a777-55e7-49f6-8637-d94ee69607c6
   tls: true
-  servername: orc.a56.me
+  servername: kozel.cc.cd
   skip-cert-verify: false
   client-fingerprint: chrome
   network: ws
   ws-opts:
-    path: /cdnws
+    path: /118.151.222.66=17317fp=chrome
     headers:
-      Host: orc.a56.me
+      Host: kozel.cc.cd
 proxy-groups:
 - name: PROXIES
   type: select
   proxies:
   - AUTO
-  - 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇭 泰国 (Thailand) 01 (家宽) - xiaohe
+  - 🇮🇩 印尼 (Indonesia) 01 - xiaohe
 rules:
 - MATCH,PROXIES
