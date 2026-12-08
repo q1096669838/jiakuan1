@@ -5,22 +5,22 @@
   "outbounds": [
     {
       "type": "vless",
-      "tag": "🇨🇱 智利 (Chile) 01 - xiaohe",
-      "server": "155.181.43.62",
-      "server_port": 60702,
-      "uuid": "4193ba00-4edd-4d44-a36d-def1ef0b5b47",
+      "tag": "🇮🇶 IQ 01 - xiaohe",
+      "server": "gm2.cdnbeelinebp.space",
+      "server_port": 443,
+      "uuid": "cf4bb54a-7b88-4edf-962b-8068c7ecfffa",
       "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "www.cloudflare.com",
+        "server_name": "gm2.cdnbeelinebp.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "firefox"
         },
         "reality": {
           "enabled": true,
-          "public_key": "U7t4RFE9MSMtC-o1DoJ8pYzKMfgVpTg6ZhTTknBrVkU",
-          "short_id": "1f2519bb96e5589c"
+          "public_key": "Zt0h6JXTBSsDwgl1duhGNc3q6tpE1IVYbJcThjTN9gY",
+          "short_id": "072e288e84e5dd58"
         }
       }
     },
@@ -29,14 +29,14 @@
       "tag": "select",
       "outbounds": [
         "auto",
-        "🇨🇱 智利 (Chile) 01 - xiaohe"
+        "🇮🇶 IQ 01 - xiaohe"
       ]
     },
     {
       "type": "urltest",
       "tag": "auto",
       "outbounds": [
-        "🇨🇱 智利 (Chile) 01 - xiaohe"
+        "🇮🇶 IQ 01 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
