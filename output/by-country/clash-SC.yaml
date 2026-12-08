@@ -25,7 +25,7 @@ proxies:
   uuid: c23c9520-ae93-4380-8328-921fd7bedc5f
   tls: true
   servername: 45.145.56.78
-  skip-cert-verify: false
+  skip-cert-verify: true
   client-fingerprint: edge
   network: grpc
   grpc-opts:
