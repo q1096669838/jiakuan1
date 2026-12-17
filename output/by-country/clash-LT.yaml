@@ -18,6 +18,17 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - name: 🇱🇹 立陶宛 (Lithuania) 02 - xiaohe
+  server: 87.86.208.15
+  port: 11371
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
   server: 45.15.179.54
   port: 443
   udp: true
@@ -29,21 +40,6 @@ proxies:
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt4.h1clayd.click
   client-fingerprint: chrome
-- name: 🇱🇹 立陶宛 (Lithuania) 03 - xiaohe
-  server: 4a5b77g.lt2.hopnode.icu
-  port: 443
-  udp: true
-  type: vless
-  uuid: 878ef920-0cc1-4d5d-aaaf-fe90b9f1a1ed
-  tls: true
-  reality-opts:
-    public-key: 9xYwAcECgoarIUROUQfchU4uPC6a0_kyIJIbFWkFv38
-    short-id: f3ce76012350ee61
-  servername: 4a5b77g.lt2.hopnode.icu
-  client-fingerprint: firefox
-  network: grpc
-  grpc-opts:
-    grpc-service-name: 5d370734886d
 proxy-groups:
 - name: PROXIES
   type: select
