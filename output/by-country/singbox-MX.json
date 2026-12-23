@@ -6,7 +6,7 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇽 墨西哥 (Mexico) 01 - xiaohe",
-      "server": "151.242.20.27",
+      "server": "151.242.20.9",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
@@ -22,18 +22,23 @@
     {
       "type": "shadowsocks",
       "tag": "🇲🇽 墨西哥 (Mexico) 03 - xiaohe",
-      "server": "151.242.20.9",
+      "server": "151.242.20.27",
       "server_port": 19999,
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     },
     {
-      "type": "shadowsocks",
+      "type": "vmess",
       "tag": "🇲🇽 墨西哥 (Mexico) 04 - xiaohe",
-      "server": "151.242.20.36",
-      "server_port": 19999,
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+      "server": "151.242.20.35",
+      "server_port": 1270,
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735",
+      "security": "auto",
+      "tls": {
+        "enabled": true,
+        "server_name": "xmfhlpy.com",
+        "insecure": false
+      }
     },
     {
       "type": "vless",
